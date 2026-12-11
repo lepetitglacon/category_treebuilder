@@ -2,7 +2,7 @@
 
 > **État (2026-12-11) : étapes 1 à 8 réalisées** sur la branche `feature/v14-lit-datahandler` (non commitée).
 > Écarts par rapport au plan :
-> - `ext_emconf.php` supprimé : déprécié en 14.2, les métadonnées sont dans `composer.json` (`extra.typo3/cms.version`, `Package.providesPackages`).
+> - Métadonnées dans `composer.json` (`extra.typo3/cms.version`, `Package.providesPackages`) : TYPO3 14.3 ignore alors `ext_emconf.php`, conservé uniquement pour TER / Tailor (versions à garder synchronisées, vérifié par `Build/Scripts/build-ter.sh`).
 > - Les lignes de l'arbre sont rendues par `<ctb-tree>` directement (pas de composant `<ctb-node>` par ligne : plus simple, plus rapide).
 > - Ajout de `normalizeSorting()` dans le writer : les catégories créées par la v3 ont toutes `sorting = 0`.
 > - Les boutons du docheader passent par `ComponentFactory` (`ButtonBar::make*()` est déprécié en v14) ; le core fournit déjà « Recharger ».

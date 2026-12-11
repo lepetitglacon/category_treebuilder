@@ -55,7 +55,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "category_treebuilder",
-            "version": "4.0.0-dev",
+            "version": "4.0.0",
             "web-dir": ".Build/public",
             "Package": {
                 "providesPackages": {}
