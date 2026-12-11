@@ -1,0 +1,5 @@
+# cat=basic; type=int+; label=Default storage folder (pid) for new top-level categories:Used when no storage folder is selected in the module. 0 = root level (admins only).
+defaultStoragePid = 0
+
+# cat=basic; type=int+; label=Spaces per indentation level in the text importer:A line indented with this many spaces counts as one level, like a tab.
+importIndentSpaces = 4

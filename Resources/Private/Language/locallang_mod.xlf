@@ -7,10 +7,10 @@
 				<source>Category Builder</source>
 			</trans-unit>
 			<trans-unit id="mlang_labels_tabdescr">
-				<source>Administrate your categories</source>
+				<source>Build and manage your category tree</source>
 			</trans-unit>
 			<trans-unit id="mlang_labels_tablabel">
-				<source>Administrate your categories</source>
+				<source>Build and manage your category tree</source>
 			</trans-unit>
 		</body>
 	</file>

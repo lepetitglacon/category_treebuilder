@@ -1,0 +1,5 @@
+"sys_category"
+,"uid","pid","parent","title","sorting","hidden","deleted","sys_language_uid","l10n_parent"
+,20,10,6,"Alpha",0,0,0,0,0
+,21,10,6,"Beta",0,0,0,0,0
+,22,10,6,"Gamma",0,0,0,0,0

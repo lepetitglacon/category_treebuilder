@@ -6,3 +6,13 @@ services:
 
   Petitglacon\CategoryTreebuilder\:
     resource: '../Classes/*'
+    exclude:
+      - '../Classes/Http/JsonResult.php'
+      - '../Classes/Service/CategoryWriteException.php'
+
+  # public: reusable by other extensions and reachable from functional tests
+  Petitglacon\CategoryTreebuilder\Service\:
+    resource: '../Classes/Service/*'
+    exclude:
+      - '../Classes/Service/CategoryWriteException.php'
+    public: true

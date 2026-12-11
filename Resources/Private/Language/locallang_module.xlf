@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:category_treebuilder/Resources/Private/Language/locallang_module.xlf" product-name="category_treebuilder">
+		<header/>
+		<body>
+			<trans-unit id="module.title" resname="module.title">
+				<source>Category Builder</source>
+			</trans-unit>
+			<trans-unit id="action.newCategory" resname="action.newCategory">
+				<source>New category</source>
+			</trans-unit>
+			<trans-unit id="action.importText" resname="action.importText">
+				<source>Import text</source>
+			</trans-unit>
+			<trans-unit id="action.exportText" resname="action.exportText">
+				<source>Export</source>
+			</trans-unit>
+			<trans-unit id="action.reload" resname="action.reload">
+				<source>Reload</source>
+			</trans-unit>
+			<trans-unit id="toolbar.storage" resname="toolbar.storage">
+				<source>Storage folder</source>
+			</trans-unit>
+			<trans-unit id="toolbar.storage.all" resname="toolbar.storage.all">
+				<source>All folders</source>
+			</trans-unit>
+			<trans-unit id="toolbar.storage.root" resname="toolbar.storage.root">
+				<source>Root level</source>
+			</trans-unit>
+			<trans-unit id="toolbar.search" resname="toolbar.search">
+				<source>Filter categories…  ( / )</source>
+			</trans-unit>
+			<trans-unit id="toolbar.expandAll" resname="toolbar.expandAll">
+				<source>Expand</source>
+			</trans-unit>
+			<trans-unit id="toolbar.collapseAll" resname="toolbar.collapseAll">
+				<source>Collapse</source>
+			</trans-unit>
+			<trans-unit id="toolbar.showHidden" resname="toolbar.showHidden">
+				<source>Show hidden</source>
+			</trans-unit>
+			<trans-unit id="toolbar.results" resname="toolbar.results">
+				<source>%d result(s)</source>
+			</trans-unit>
+			<trans-unit id="tree.root" resname="tree.root">
+				<source>Categories</source>
+			</trans-unit>
+			<trans-unit id="tree.empty" resname="tree.empty">
+				<source>No category yet. Create one or import a text list.</source>
+			</trans-unit>
+			<trans-unit id="tree.noMatch" resname="tree.noMatch">
+				<source>No category contains “%s”</source>
+			</trans-unit>
+			<trans-unit id="tree.hidden" resname="tree.hidden">
+				<source>hidden</source>
+			</trans-unit>
+			<trans-unit id="tree.orphan" resname="tree.orphan">
+				<source>parent missing</source>
+			</trans-unit>
+			<trans-unit id="tree.help.navigate" resname="tree.help.navigate">
+				<source>navigate</source>
+			</trans-unit>
+			<trans-unit id="tree.help.toggle" resname="tree.help.toggle">
+				<source>expand</source>
+			</trans-unit>
+			<trans-unit id="tree.help.rename" resname="tree.help.rename">
+				<source>rename</source>
+			</trans-unit>
+			<trans-unit id="tree.help.sibling" resname="tree.help.sibling">
+				<source>new sibling</source>
+			</trans-unit>
+			<trans-unit id="tree.help.delete" resname="tree.help.delete">
+				<source>delete</source>
+			</trans-unit>
+			<trans-unit id="tree.help.drag" resname="tree.help.drag">
+				<source>Drag &amp; drop to move</source>
+			</trans-unit>
+			<trans-unit id="menu.rename" resname="menu.rename">
+				<source>Rename</source>
+			</trans-unit>
+			<trans-unit id="menu.edit" resname="menu.edit">
+				<source>Edit in form</source>
+			</trans-unit>
+			<trans-unit id="menu.hide" resname="menu.hide">
+				<source>Hide</source>
+			</trans-unit>
+			<trans-unit id="menu.show" resname="menu.show">
+				<source>Show</source>
+			</trans-unit>
+			<trans-unit id="menu.newChild" resname="menu.newChild">
+				<source>New category inside</source>
+			</trans-unit>
+			<trans-unit id="menu.newSibling" resname="menu.newSibling">
+				<source>New category after</source>
+			</trans-unit>
+			<trans-unit id="menu.importInside" resname="menu.importInside">
+				<source>Import text inside…</source>
+			</trans-unit>
+			<trans-unit id="menu.exportBranch" resname="menu.exportBranch">
+				<source>Export this branch</source>
+			</trans-unit>
+			<trans-unit id="menu.generateInside" resname="menu.generateInside">
+				<source>Generate fake categories inside…</source>
+			</trans-unit>
+			<trans-unit id="menu.delete" resname="menu.delete">
+				<source>Delete</source>
+			</trans-unit>
+			<trans-unit id="detail.title" resname="detail.title">
+				<source>Selected category</source>
+			</trans-unit>
+			<trans-unit id="detail.root" resname="detail.root">
+				<source>Root</source>
+			</trans-unit>
+			<trans-unit id="detail.rootHelp" resname="detail.rootHelp">
+				<source>Select a category to see its details.</source>
+			</trans-unit>
+			<trans-unit id="detail.topLevel" resname="detail.topLevel">
+				<source>Top-level category</source>
+			</trans-unit>
+			<trans-unit id="detail.uid" resname="detail.uid">
+				<source>uid</source>
+			</trans-unit>
+			<trans-unit id="detail.folder" resname="detail.folder">
+				<source>Folder</source>
+			</trans-unit>
+			<trans-unit id="detail.parent" resname="detail.parent">
+				<source>Parent</source>
+			</trans-unit>
+			<trans-unit id="detail.parentRoot" resname="detail.parentRoot">
+				<source>— root —</source>
+			</trans-unit>
+			<trans-unit id="detail.descendants" resname="detail.descendants">
+				<source>Descendants</source>
+			</trans-unit>
+			<trans-unit id="detail.status" resname="detail.status">
+				<source>Status</source>
+			</trans-unit>
+			<trans-unit id="detail.visible" resname="detail.visible">
+				<source>Visible</source>
+			</trans-unit>
+			<trans-unit id="detail.hidden" resname="detail.hidden">
+				<source>Hidden</source>
+			</trans-unit>
+			<trans-unit id="detail.rename" resname="detail.rename">
+				<source>Rename</source>
+			</trans-unit>
+			<trans-unit id="detail.form" resname="detail.form">
+				<source>Form</source>
+			</trans-unit>
+			<trans-unit id="detail.child" resname="detail.child">
+				<source>Child</source>
+			</trans-unit>
+			<trans-unit id="detail.import" resname="detail.import">
+				<source>Import</source>
+			</trans-unit>
+			<trans-unit id="detail.delete" resname="detail.delete">
+				<source>Delete</source>
+			</trans-unit>
+			<trans-unit id="detail.deleteWithChildren" resname="detail.deleteWithChildren">
+				<source>Delete (+%d subcategories)</source>
+			</trans-unit>
+			<trans-unit id="stats.categories" resname="stats.categories">
+				<source>categories</source>
+			</trans-unit>
+			<trans-unit id="stats.depth" resname="stats.depth">
+				<source>max depth</source>
+			</trans-unit>
+			<trans-unit id="stats.hidden" resname="stats.hidden">
+				<source>hidden</source>
+			</trans-unit>
+			<trans-unit id="dev.title" resname="dev.title">
+				<source>Dev tools</source>
+			</trans-unit>
+			<trans-unit id="dev.generateHelp" resname="dev.generateHelp">
+				<source>Generates random categories in the selection (or at the top level).</source>
+			</trans-unit>
+			<trans-unit id="dev.generate" resname="dev.generate">
+				<source>Generate</source>
+			</trans-unit>
+			<trans-unit id="dev.fakerMissing" resname="dev.fakerMissing">
+				<source>Install fakerphp/faker to enable the generator.</source>
+			</trans-unit>
+			<trans-unit id="dev.deleteAllHelp" resname="dev.deleteAllHelp">
+				<source>Deletes every category of the selected folder. Administrators only.</source>
+			</trans-unit>
+			<trans-unit id="dev.deleteAll" resname="dev.deleteAll">
+				<source>Delete all…</source>
+			</trans-unit>
+			<trans-unit id="import.title" resname="import.title">
+				<source>Import categories from text</source>
+			</trans-unit>
+			<trans-unit id="import.insert" resname="import.insert">
+				<source>Insert</source>
+			</trans-unit>
+			<trans-unit id="import.inside" resname="import.inside">
+				<source>inside</source>
+			</trans-unit>
+			<trans-unit id="import.after" resname="import.after">
+				<source>after</source>
+			</trans-unit>
+			<trans-unit id="import.help" resname="import.help">
+				<source>One category per line · Tab (or %d spaces) to create a child</source>
+			</trans-unit>
+			<trans-unit id="import.preview" resname="import.preview">
+				<source>Preview</source>
+			</trans-unit>
+			<trans-unit id="import.count" resname="import.count">
+				<source>%d category(ies)</source>
+			</trans-unit>
+			<trans-unit id="import.create" resname="import.create">
+				<source>Create</source>
+			</trans-unit>
+			<trans-unit id="import.createN" resname="import.createN">
+				<source>Create %d category(ies)</source>
+			</trans-unit>
+			<trans-unit id="import.footer" resname="import.footer">
+				<source>Single DataHandler operation, can be undone from the record history.</source>
+			</trans-unit>
+			<trans-unit id="import.error.skip" resname="import.error.skip">
+				<source>Line %d: indentation skips a level (expected at most %d, got %d)</source>
+			</trans-unit>
+			<trans-unit id="import.error.tooLong" resname="import.error.tooLong">
+				<source>Line %d: title is longer than 255 characters</source>
+			</trans-unit>
+			<trans-unit id="export.title" resname="export.title">
+				<source>Export as text</source>
+			</trans-unit>
+			<trans-unit id="export.copy" resname="export.copy">
+				<source>Copy</source>
+			</trans-unit>
+			<trans-unit id="export.download" resname="export.download">
+				<source>Download</source>
+			</trans-unit>
+			<trans-unit id="confirm.delete.title" resname="confirm.delete.title">
+				<source>Delete category?</source>
+			</trans-unit>
+			<trans-unit id="confirm.delete.message" resname="confirm.delete.message">
+				<source>Delete “%s”?</source>
+			</trans-unit>
+			<trans-unit id="confirm.delete.messageWithChildren" resname="confirm.delete.messageWithChildren">
+				<source>Delete “%s” and its %d subcategories?</source>
+			</trans-unit>
+			<trans-unit id="confirm.deleteAll.title" resname="confirm.deleteAll.title">
+				<source>Delete all categories?</source>
+			</trans-unit>
+			<trans-unit id="confirm.deleteAll.message" resname="confirm.deleteAll.message">
+				<source>This deletes %d categories of the selected folder. Type the number to confirm.</source>
+			</trans-unit>
+			<trans-unit id="confirm.generate.title" resname="confirm.generate.title">
+				<source>Generate fake categories</source>
+			</trans-unit>
+			<trans-unit id="confirm.generate.message" resname="confirm.generate.message">
+				<source>How many categories should be generated inside “%s”?</source>
+			</trans-unit>
+			<trans-unit id="button.cancel" resname="button.cancel">
+				<source>Cancel</source>
+			</trans-unit>
+			<trans-unit id="button.delete" resname="button.delete">
+				<source>Delete</source>
+			</trans-unit>
+			<trans-unit id="button.close" resname="button.close">
+				<source>Close</source>
+			</trans-unit>
+			<trans-unit id="notify.created" resname="notify.created">
+				<source>Category created</source>
+			</trans-unit>
+			<trans-unit id="notify.renamed" resname="notify.renamed">
+				<source>Category renamed</source>
+			</trans-unit>
+			<trans-unit id="notify.moved" resname="notify.moved">
+				<source>Category moved</source>
+			</trans-unit>
+			<trans-unit id="notify.movedDetail" resname="notify.movedDetail">
+				<source>“%s” → %s “%s”</source>
+			</trans-unit>
+			<trans-unit id="notify.position.inside" resname="notify.position.inside">
+				<source>inside</source>
+			</trans-unit>
+			<trans-unit id="notify.position.before" resname="notify.position.before">
+				<source>before</source>
+			</trans-unit>
+			<trans-unit id="notify.position.after" resname="notify.position.after">
+				<source>after</source>
+			</trans-unit>
+			<trans-unit id="notify.deleted" resname="notify.deleted">
+				<source>“%s” deleted</source>
+			</trans-unit>
+			<trans-unit id="notify.deletedWithChildren" resname="notify.deletedWithChildren">
+				<source>with %d subcategories</source>
+			</trans-unit>
+			<trans-unit id="notify.deletedAll" resname="notify.deletedAll">
+				<source>%d categories deleted</source>
+			</trans-unit>
+			<trans-unit id="notify.undo" resname="notify.undo">
+				<source>Undo</source>
+			</trans-unit>
+			<trans-unit id="notify.restored" resname="notify.restored">
+				<source>Categories restored</source>
+			</trans-unit>
+			<trans-unit id="notify.imported" resname="notify.imported">
+				<source>%d categories created</source>
+			</trans-unit>
+			<trans-unit id="notify.generated" resname="notify.generated">
+				<source>%d categories generated</source>
+			</trans-unit>
+			<trans-unit id="notify.hiddenOn" resname="notify.hiddenOn">
+				<source>Category hidden</source>
+			</trans-unit>
+			<trans-unit id="notify.hiddenOff" resname="notify.hiddenOff">
+				<source>Category visible</source>
+			</trans-unit>
+			<trans-unit id="notify.copied" resname="notify.copied">
+				<source>Copied to clipboard</source>
+			</trans-unit>
+			<trans-unit id="notify.error" resname="notify.error">
+				<source>Action failed</source>
+			</trans-unit>
+			<trans-unit id="notify.forbidden" resname="notify.forbidden">
+				<source>You are not allowed to modify categories.</source>
+			</trans-unit>
+			<trans-unit id="new.defaultTitle" resname="new.defaultTitle">
+				<source>New category</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

@@ -1,0 +1,15 @@
+{
+  "name": "category-treebuilder-backend",
+  "private": true,
+  "description": "Dev tooling only: compiles Resources/Private/TypeScript to Resources/Public/JavaScript. Lit and @typo3/* are provided at runtime by the TYPO3 backend import map.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch --preserveWatchOutput",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "lit": "~3.2.0",
+    "typescript": "^5.7.0"
+  }
+}

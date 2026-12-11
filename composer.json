@@ -1,16 +1,38 @@
 {
     "name": "petitglacon/category-treebuilder",
     "type": "typo3-cms-extension",
-    "description": "Build and manage your category tree.",
-    "authors": [],
+    "description": "Category Tree Builder - Build and manage your category tree: drag & drop, inline editing, plain-text import/export.",
     "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "petitglacon",
+            "email": "estebangagneur03@gmail.com",
+            "role": "Developer"
+        }
+    ],
     "require": {
-        "typo3/cms-core": "^13.4 || ^12.4",
-        "fakerphp/faker": "^1.23"
+        "php": "^8.2",
+        "typo3/cms-backend": "^14.3",
+        "typo3/cms-core": "^14.3"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "phpstan/phpstan": "^2.1.33",
+        "phpunit/phpunit": "^11.5 || ^12.1",
+        "saschaegerer/phpstan-typo3": "^3.1",
+        "typo3/testing-framework": "^9.3"
+    },
+    "suggest": {
+        "fakerphp/faker": "Enables the \"Generate fake categories\" dev tool (Development context only)"
     },
     "autoload": {
         "psr-4": {
             "Petitglacon\\CategoryTreebuilder\\": "Classes"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Petitglacon\\CategoryTreebuilder\\Tests\\": "Tests"
         }
     },
     "replace": {
@@ -18,13 +40,26 @@
     },
     "config": {
         "vendor-dir": ".Build/vendor",
-        "bin-dir": ".Build/bin"
+        "bin-dir": ".Build/bin",
+        "sort-packages": true,
+        "allow-plugins": {
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        }
+    },
+    "scripts": {
+        "test:unit": "phpunit -c Build/phpunit/UnitTests.xml",
+        "test:functional": "phpunit -c Build/phpunit/FunctionalTests.xml",
+        "phpstan": "phpstan analyse -c Build/phpstan/phpstan.neon --no-progress"
     },
     "extra": {
         "typo3/cms": {
-            "cms-package-dir": "{$vendor-dir}/typo3/cms",
+            "extension-key": "category_treebuilder",
+            "version": "4.0.0-dev",
             "web-dir": ".Build/public",
-            "extension-key": "category_treebuilder"
+            "Package": {
+                "providesPackages": {}
+            }
         }
     }
 }

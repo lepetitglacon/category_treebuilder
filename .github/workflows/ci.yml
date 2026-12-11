@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [master, 'feature/**']
+  pull_request:
+
+jobs:
+  php:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.2', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: intl, pdo_sqlite, gd, zip
+          coverage: none
+
+      - name: Install dependencies
+        run: composer install --no-interaction --no-progress
+
+      - name: PHPStan
+        run: composer phpstan
+
+      - name: Unit tests
+        run: composer test:unit
+
+      - name: Functional tests (SQLite)
+        run: composer test:functional
+        env:
+          typo3DatabaseDriver: pdo_sqlite
+
+  javascript:
+    name: TypeScript
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Compiled JavaScript is up to date
+        run: |
+          npm run build
+          git diff --exit-code -- Resources/Public/JavaScript || (echo "Run 'npm run build' and commit Resources/Public/JavaScript" && exit 1)
